@@ -1,0 +1,38 @@
+{
+  "Cleanse the Barrow Downs": [
+    {
+      "Name": "Godofredo Rotwickson",
+      "CharacterClass": "Cleric",
+      "Role": "Healer"
+    },
+    {
+      "Name": "Boris Dragoslav",
+      "CharacterClass": "Paladin",
+      "Role": "Tank"
+    },
+    {
+      "Name": "Trombumbular",
+      "CharacterClass": "Wizard",
+      "Role": "Support"
+    }
+  ],
+  "Guard the pilgrims road": [
+    {
+      "Name": "Elrond the Fat One",
+      "CharacterClass": "Cleric",
+      "Role": "Pilgrim"
+    }
+  ],
+  "Defeat Akron": [
+    {
+      "Name": "Boris Dragoslav",
+      "CharacterClass": "Paladin",
+      "Role": "Tank"
+    },
+    {
+      "Name": "Elrond the Fat One",
+      "CharacterClass": "Cleric",
+      "Role": "Guide"
+    }
+  ]
+}
